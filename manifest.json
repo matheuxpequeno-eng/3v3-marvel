@@ -1,0 +1,12 @@
+{
+  "name": "Marvel Arena 3v3 - Protótipo",
+  "short_name": "Arena 3v3",
+  "description": "Protótipo de combate em arena 3 contra 3 para navegador mobile.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#050914",
+  "theme_color": "#080d18",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
